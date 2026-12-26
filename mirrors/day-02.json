@@ -1,0 +1,12 @@
+{
+ "day":2,"title":"I have… | मेरे पास … है","goal":"I can make a new sentence using I have. | मैं I have से नया वाक्य बना सकता/सकती हूँ।",
+ "questions":[
+ {"question":"I have ___ eraser. (a / an)","hindi":"सही शब्द चुनें: a या an।","model":"I have an eraser.","meaning":"मेरे पास एक रबड़ है।","tip":"Use an before a vowel sound. | स्वर की ध्वनि से पहले an लगाएँ।"},
+ {"question":"I have three ___. (book / books)","hindi":"सही शब्द चुनें।","model":"I have three books.","meaning":"मेरे पास तीन किताबें हैं।","tip":"One book, three books. | एक किताब, तीन किताबें।"},
+ {"question":"Arrange: notebook / a / have / I","hindi":"शब्दों को सही क्रम में लिखें।","model":"I have a notebook.","meaning":"मेरे पास एक कॉपी है।","tip":"Start with I have. | I have से शुरू करें।"},
+ {"question":"What do you have in your bag or near you?","hindi":"आपके बैग में या आपके पास क्या है?","model":"I have a pen.","meaning":"मेरे पास एक पेन है।","tip":"Choose something you really have. | कोई अपनी परिचित चीज़ चुनें।"},
+ {"question":"How many things of the same kind do you have?","hindi":"आपके पास एक जैसी कितनी चीज़ें हैं?","model":"I have two notebooks.","meaning":"मेरे पास दो कॉपियाँ हैं।","tip":"Use the number and the object. | संख्या और चीज़ का नाम लिखें।"},
+ {"question":"Write a new sentence about something else you have.","hindi":"अपने पास मौजूद किसी दूसरी चीज़ के बारे में नया वाक्य लिखें।","model":"I have an umbrella.","meaning":"मेरे पास एक छाता है।","tip":"Use your own idea. | अपना विचार लिखें।"},
+ {"question":"Introduce yourself in 3–4 sentences, including I have.","hindi":"अपने बारे में 3–4 वाक्य बोलें और लिखें। I have से एक वाक्य जोड़ें।","model":"My name is Aman.\nI live in Delhi.\nI have a notebook.\nI have two pens.","meaning":"मेरा नाम अमन है। मैं दिल्ली में रहता हूँ। मेरे पास एक कॉपी है। मेरे पास दो पेन हैं।","tip":"Speak first, then write without looking. | पहले बोलें, फिर बिना देखे लिखें।"}
+ ]
+}

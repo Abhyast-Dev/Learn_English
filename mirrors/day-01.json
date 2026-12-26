@@ -1,0 +1,14 @@
+{
+ "day":1,"title":"Introducing myself | अपना परिचय","goal":"I can introduce myself in English. | मैं अंग्रेज़ी में अपना परिचय दे सकता/सकती हूँ।",
+ "questions":[
+ {"question":"What is your name?","hindi":"आपका नाम क्या है?","model":"My name is Aman.","meaning":"मेरा नाम अमन है।","tip":"Use 'My name is' and your own name. | My name is के बाद अपना नाम बोलें।"},
+ {"question":"How old are you?","hindi":"आपकी उम्र कितनी है?","model":"I am 12 years old.","meaning":"मैं 12 साल का हूँ।","tip":"I am + age + years old. | अपनी उम्र लिखें।"},
+ {"question":"Where do you live?","hindi":"आप कहाँ रहते हैं?","model":"I live in Delhi.","meaning":"मैं दिल्ली में रहता हूँ।","tip":"I live in + place. | अपनी जगह का नाम लिखें।"},
+ {"question":"Which class do you study in?","hindi":"आप किस कक्षा में पढ़ते हैं?","model":"I study in class six.","meaning":"मैं छठी कक्षा में पढ़ता हूँ।","tip":"Use your own class. If not applicable, try 'I am a learner.' | अपनी कक्षा लिखें।"},
+ {"question":"What do you like to do in your free time?","hindi":"आपको खाली समय में क्या करना पसंद है?","model":"I like to draw.","meaning":"मुझे चित्र बनाना पसंद है।","tip":"I like to + action (read, play, draw). | अपनी पसंद का काम लिखें।"},
+ {"question":"What is your favourite food?","hindi":"आपका पसंदीदा भोजन क्या है?","model":"My favourite food is rice.","meaning":"मेरा पसंदीदा भोजन चावल है।","tip":"Use 'My favourite food is' and your own choice. | अपना पसंदीदा भोजन लिखें।"},
+ {"question":"Which game do you like to play?","hindi":"आपको कौन-सा खेल खेलना पसंद है?","model":"I like to play cricket.","meaning":"मुझे क्रिकेट खेलना पसंद है।","tip":"Use 'I like to play' and a game you enjoy. | अपनी पसंद का खेल लिखें।"},
+ {"question":"What is your favourite colour?","hindi":"आपका पसंदीदा रंग कौन-सा है?","model":"My favourite colour is blue.","meaning":"मेरा पसंदीदा रंग नीला है।","tip":"Use your own favourite colour. | अपना पसंदीदा रंग लिखें।"},
+ {"question":"Introduce yourself in English.","hindi":"अंग्रेज़ी में अपना परिचय दें।","model":"My name is Aman.\nI am 12 years old.\nI live in Delhi.\nI like to draw.","meaning":"मेरा नाम अमन है। मैं 12 साल का हूँ। मैं दिल्ली में रहता हूँ। मुझे चित्र बनाना पसंद है।","tip":"Try saying your OWN sentences and writing them without looking. | अपने वाक्य बिना देखे बोलें और लिखें।"}
+ ]
+}
