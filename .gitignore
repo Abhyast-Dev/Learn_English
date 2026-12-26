@@ -1,0 +1,7 @@
+private/
+data/private/
+*.env
+.env*
+*.zip
+access-codes.json
+*_Private_Key.json
