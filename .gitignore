@@ -1,0 +1,7 @@
+# Never commit the private developer source or access codes.
+private/
+*.env
+.env*
+access-codes.json
+*_Private_Key.json
+*.zip
