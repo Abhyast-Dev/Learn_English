@@ -7,10 +7,10 @@
     "topic": "My name is... / I am...",
     "unlocked": true,
     "milestone": "Baseline check",
-    "videoUrl": "",
+    "videoUrl": "https://youtu.be/wrfSc-P3N9Y?si=Eqan0tjQbmMOpPgg",
     "formUrl": "https://forms.gle/ruFibDMBaHcTxuxZ8",
     "notebookPrompt": "Speak and write two or more sentences about yourself. | अपने बारे में दो या अधिक वाक्य बोलें और लिखें।",
-    "modelAnswer": "",
+    "modelAnswer": "My name is Aman. I am 11 years old.I study in class 6.I live in Vikaspuri.",
     "activityUrl": "activities/day-01.html",
     "mirrorUrl": "mirrors/day-01.json"
   },
