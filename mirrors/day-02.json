@@ -1,12 +1,56 @@
 {
- "day":2,"title":"I have… | मेरे पास … है","goal":"I can make a new sentence using I have. | मैं I have से नया वाक्य बना सकता/सकती हूँ।",
- "questions":[
- {"question":"I have ___ eraser. (a / an)","hindi":"सही शब्द चुनें: a या an।","model":"I have an eraser.","meaning":"मेरे पास एक रबड़ है।","tip":"Use an before a vowel sound. | स्वर की ध्वनि से पहले an लगाएँ।"},
- {"question":"I have three ___. (book / books)","hindi":"सही शब्द चुनें।","model":"I have three books.","meaning":"मेरे पास तीन किताबें हैं।","tip":"One book, three books. | एक किताब, तीन किताबें।"},
- {"question":"Arrange: notebook / a / have / I","hindi":"शब्दों को सही क्रम में लिखें।","model":"I have a notebook.","meaning":"मेरे पास एक कॉपी है।","tip":"Start with I have. | I have से शुरू करें।"},
- {"question":"What do you have in your bag or near you?","hindi":"आपके बैग में या आपके पास क्या है?","model":"I have a pen.","meaning":"मेरे पास एक पेन है।","tip":"Choose something you really have. | कोई अपनी परिचित चीज़ चुनें।"},
- {"question":"How many things of the same kind do you have?","hindi":"आपके पास एक जैसी कितनी चीज़ें हैं?","model":"I have two notebooks.","meaning":"मेरे पास दो कॉपियाँ हैं।","tip":"Use the number and the object. | संख्या और चीज़ का नाम लिखें।"},
- {"question":"Write a new sentence about something else you have.","hindi":"अपने पास मौजूद किसी दूसरी चीज़ के बारे में नया वाक्य लिखें।","model":"I have an umbrella.","meaning":"मेरे पास एक छाता है।","tip":"Use your own idea. | अपना विचार लिखें।"},
- {"question":"Introduce yourself in 3–4 sentences, including I have.","hindi":"अपने बारे में 3–4 वाक्य बोलें और लिखें। I have से एक वाक्य जोड़ें।","model":"My name is Aman.\nI live in Delhi.\nI have a notebook.\nI have two pens.","meaning":"मेरा नाम अमन है। मैं दिल्ली में रहता हूँ। मेरे पास एक कॉपी है। मेरे पास दो पेन हैं।","tip":"Speak first, then write without looking. | पहले बोलें, फिर बिना देखे लिखें।"}
- ]
+  "day": 2,
+  "title": "I have… | मेरे पास … है",
+  "goal": "I can construct new sentences using I have. | मैं I have से नए वाक्य बना सकता/सकती हूँ।",
+  "questions": [
+    {
+      "question": "I have ___ orange. (a / an)",
+      "hindi": "सही शब्द चुनें: a या an।",
+      "model": "I have an orange.",
+      "meaning": "मेरे पास एक संतरा है।",
+      "tip": "Orange begins with a vowel sound (ऑ). Use an. | स्वर की ध्वनि से पहले an लगाएँ।"
+    },
+    {
+      "question": "I have ___ ruler. (a / an)",
+      "hindi": "सही शब्द चुनें: a या an।",
+      "model": "I have a ruler.",
+      "meaning": "मेरे पास एक स्केल है।",
+      "tip": "Ruler (रूलर) begins with a consonant sound. Use a. | व्यंजन की ध्वनि से पहले a लगाएँ।"
+    },
+    {
+      "question": "Make a sentence using 'four pencils'.",
+      "hindi": "चार पेंसिलों के बारे में एक पूरा वाक्य बनाएँ।",
+      "model": "I have four pencils.",
+      "meaning": "मेरे पास चार पेंसिलें हैं।",
+      "tip": "One pencil, four pencils. | एक पेंसिल, चार पेंसिलें।"
+    },
+    {
+      "question": "Find and correct the mistake: I have a egg.",
+      "hindi": "वाक्य में गलती पहचानें और सुधारें।",
+      "model": "I have an egg.",
+      "meaning": "मेरे पास एक अंडा है।",
+      "tip": "Egg (एग) begins with a vowel sound. Think before choosing a or an. | पहली ध्वनि पर ध्यान दें।"
+    },
+    {
+      "question": "Imagine you have a ball. The ball is red. Can you say this in one sentence?",
+      "hindi": "कल्पना करें कि आपके पास एक लाल गेंद है। इसे एक वाक्य में कैसे बोलेंगे?",
+      "model": "I have a red ball.",
+      "meaning": "मेरे पास एक लाल गेंद है।",
+      "tip": "Say the colour before the name of the object. | वस्तु के नाम से पहले उसका रंग बताएँ।"
+    },
+    {
+      "question": "Imagine you are going to the playground. Think of one thing you have and make a sentence.",
+      "hindi": "कल्पना करें कि आप खेल के मैदान में जा रहे हैं। अपने पास मौजूद किसी एक चीज़ के बारे में वाक्य बनाएँ।",
+      "model": "I have a football.",
+      "meaning": "मेरे पास एक फुटबॉल है।",
+      "tip": "Your answer can be different. Think of your own object. | आपका उत्तर अलग हो सकता है। स्वयं सोचें।"
+    },
+    {
+      "question": "Think of two different things around you. Speak and write two new sentences without help.",
+      "hindi": "अपने आसपास की दो अलग-अलग चीज़ों के बारे में सोचें। बिना मदद के दो नए वाक्य बोलें और लिखें।",
+      "model": "I have a bottle.\nI have two cups.",
+      "meaning": "मेरे पास एक बोतल है।\nमेरे पास दो कप हैं।",
+      "tip": "Use your own words. Speak first, then write. | अपने शब्दों का प्रयोग करें। पहले बोलें, फिर लिखें।"
+    }
+  ]
 }
