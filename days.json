@@ -25,7 +25,7 @@
     "videoUrl": "https://youtu.be/YxWTtbAwWKo",
     "formUrl": "https://forms.gle/GCuLE2Ah4zwTbJGJ8",
     "notebookPrompt": "Speak first, then write 3–4 sentences about yourself. Include at least one sentence beginning with I have. | पहले बोलें, फिर अपने बारे में 3–4 वाक्य लिखें। कम से कम एक वाक्य I have से शुरू करें।",
-    "modelAnswer": "My name is Aman.\nI am 12 years old.\nI have a blue school bag.\nI have two notebooks.\n\nमेरा नाम अमन है।\nमैं 12 साल का हूँ।\nमेरे पास एक नीला स्कूल बैग है।\nमेरे पास दो कॉपियाँ हैं।",
+    "modelAnswer": "My name is Aman.\nI am 12 years old.\nI have a blue school bag.\nI have two notebooks.\n",
     "activityUrl": "activities/day-02.html",
     "mirrorUrl": "mirrors/day-02.json"
   },
@@ -37,12 +37,12 @@
     "topic": "I like...",
     "unlocked": false,
     "milestone": null,
-    "videoUrl": "",
-    "formUrl": "",
+    "videoUrl": "https://youtu.be/YxWTtbAwWKo",
+    "formUrl": "https://forms.gle/GCuLE2Ah4zwTbJGJ8",
     "notebookPrompt": "Write 2 sentences about things you like using 'I like...'",
-    "modelAnswer": "",
-    "activityUrl": "",
-    "mirrorUrl": ""
+    "modelAnswer": "I like mangoes.\n I like to play cricket.",
+    "activityUrl": "activities/day-03.html",
+    "mirrorUrl": "mirrors/day-03.json"
   },
   {
     "day": 4,
