@@ -1,0 +1,56 @@
+{
+  "day": 3,
+  "title": "I like… | मुझे … पसंद है",
+  "goal": "I can construct new sentences using I like. | मैं I like से नए वाक्य बना सकता/सकती हूँ।",
+  "questions": [
+    {
+      "question": "I ___ mangoes. (like / have)",
+      "hindi": "सही शब्द चुनें: like या have। मुझे आम पसंद हैं।",
+      "model": "I like mangoes.",
+      "meaning": "मुझे आम पसंद हैं।",
+      "tip": "Use like to express your preference. | अपनी पसंद बताने के लिए like का प्रयोग करें।"
+    },
+    {
+      "question": "Make a sentence using 'I like' and 'music'.",
+      "hindi": "I like और music का प्रयोग करके एक वाक्य बनाएँ।",
+      "model": "I like music.",
+      "meaning": "मुझे संगीत पसंद है।",
+      "tip": "Use I like followed by the name of something you enjoy. | I like के बाद अपनी पसंद की चीज़ का नाम बताएँ।"
+    },
+    {
+      "question": "I like ___ play cricket. (to / a)",
+      "hindi": "सही शब्द चुनें: to या a।",
+      "model": "I like to play cricket.",
+      "meaning": "मुझे क्रिकेट खेलना पसंद है।",
+      "tip": "Use I like to followed by an action word. | I like to के बाद क्रिया का प्रयोग करें।"
+    },
+    {
+      "question": "Find and correct the mistake: I like to football.",
+      "hindi": "वाक्य में गलती पहचानें और सुधारें।",
+      "model": "I like football.",
+      "meaning": "मुझे फुटबॉल पसंद है।",
+      "tip": "Say I like football or I like to play football. | किसी खेल का नाम सीधे like के बाद और क्रिया like to के बाद लगा सकते हैं।"
+    },
+    {
+      "question": "Imagine someone asks you, 'What do you like to do in your free time?' What will you say?",
+      "hindi": "कल्पना करें कि कोई आपसे पूछता है कि आपको खाली समय में क्या करना पसंद है। आप क्या कहेंगे?",
+      "model": "I like to draw pictures.",
+      "meaning": "मुझे चित्र बनाना पसंद है।",
+      "tip": "Think of an activity you enjoy. Your answer can be different. | अपनी पसंद के किसी काम के बारे में सोचें।"
+    },
+    {
+      "question": "Write two sentences about things you like using 'I like...'.",
+      "hindi": "अपनी पसंद के बारे में I like का प्रयोग करते हुए दो वाक्य लिखें।",
+      "model": "I like mangoes.\nI like to play cricket.",
+      "meaning": "मुझे आम पसंद हैं।\nमुझे क्रिकेट खेलना पसंद है।",
+      "tip": "Think of something you like and something you like to do. | अपनी पसंद की किसी चीज़ और किसी पसंदीदा काम के बारे में सोचें।"
+    },
+    {
+      "question": "Introduce yourself in three sentences. Talk about who you are, what you have and what you like. Speak and write without help.",
+      "hindi": "तीन वाक्यों में अपना परिचय दें। अपने बारे में, अपने पास मौजूद किसी चीज़ और अपनी पसंद के बारे में बताएँ। बिना मदद के पहले बोलें, फिर लिखें।",
+      "model": "My name is Aman.\nI have a bicycle.\nI like to ride my bicycle.",
+      "meaning": "मेरा नाम अमन है।\nमेरे पास एक साइकिल है।\nमुझे अपनी साइकिल चलाना पसंद है।",
+      "tip": "Use what you have learnt over the last three days. Make your own sentences. | पिछले तीन दिनों में जो सीखा है, उसका प्रयोग करते हुए अपने वाक्य बनाएँ।"
+    }
+  ]
+}
