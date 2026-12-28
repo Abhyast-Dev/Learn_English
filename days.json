@@ -40,7 +40,7 @@
     "videoUrl": "https://youtu.be/YxWTtbAwWKo",
     "formUrl": "https://forms.gle/GCuLE2Ah4zwTbJGJ8",
     "notebookPrompt": "Write 2 sentences about things you like using 'I like...'",
-    "modelAnswer": "I like mangoes.\n I like to play cricket.",
+    "modelAnswer": "I like mangoes.\n I like to play cricket."
     "activityUrl": "activities/day-03.html",
     "mirrorUrl": "mirrors/day-03.json"
   },
